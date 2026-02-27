@@ -1,0 +1,641 @@
+/* General Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('https://img.freepik.com/premium-photo/dark-background-with-bunch-connected-lines_662214-341860.jpg');
+}
+.card-body .card-text {
+  font-size: 1rem;
+  color: aqua;
+  margin-top: 0.5rem;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: aqua;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+
+
+/* Hero Section */
+.hero-gradient {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),         /* dark top */
+      rgba(0, 123, 255, 0.4),     /* blue middle */
+      rgba(0, 0, 0, 0.6)          /* dark bottom */
+    ),
+    url('https://wallpapercave.com/wp/wp10588538.jpg') center center no-repeat;
+
+  background-size: cover; /* ✅ Ensures full coverage */
+  position: relative;
+  color: white;
+  padding: 4rem 0;
+  min-height: 90vh;
+  overflow: hidden;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark semi-transparent overlay */
+  z-index: 1;
+}
+
+.hero-gradient .row {
+  position: relative;
+  z-index: 2; /* bring text above the overlay */
+}
+
+
+
+.hero-section h1,
+.hero-section h2 {
+  color: green(255, 255, 255);
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-outline-light {
+  color: aqua;
+  border: 2px solid green;
+  background-color: transparent;
+  padding: 10px 20px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+.btn-outline-light:hover {
+  background-color: white;
+  color: #007bff;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+/* Carousel Section */
+#categoryCarousel {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Gradient background */
+  border-radius: 20px;
+  padding: 2rem 0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  
+}
+
+/* Carousel Cards */
+.carousel .card {
+  background: linear-gradient(to top, #ffffff, #7097e0);
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  background-size: cover;
+  height: 50%;
+  width: 100%;
+}
+
+.carousel .card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+  border: 2px solid #0d6efd; /* blue border on hover */
+
+}
+
+/* Carousel Images */
+.carousel .card-img-top {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease-in-out, filter 0.3s ease;
+  border-bottom: 4px solid #0d6efd;
+}
+
+.carousel .card:hover .card-img-top {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+ 
+}
+
+/* Carousel Text */
+.carousel .card-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #0d6efd;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  
+}
+
+@media (max-width: 968px) {
+  .carousel .card {
+    width: 100% !important;
+    height: 400px;
+  }
+}
+  .carousel .card-img-top {
+  height: 500px;
+  object-fit: cover; /* Optional: keeps image proportions and fills area */
+}
+.category-title {
+  color: aqua; /* or any color like #ff5722, white, etc. */
+}
+
+
+
+
+
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease-in-out;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+}
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: aqua; /* ✅ Aqua text color */
+}
+
+
+
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: center;
+  color: aqua; 
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: aqua;
+  text-align: center;
+  color: aqua; 
+}
+
+/* Vehicle Cards */
+
+
+.vehicle-card button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.vehicle-card .btn-success {
+  background-color: #28a745;
+  border: none;
+  color: blueviolet;
+}
+.vehicle-card .btn-success:hover {
+  background-color: #218838;
+}
+
+.vehicle-card .btn-outline-primary {
+  border: 1px solid #007bff;
+  color: #007bff;
+  background-color: transparent;
+}
+.vehicle-card .btn-outline-primary:hover {
+  background-color: #007bff;
+  color: aqua;
+}
+
+.vehicle-section-title {
+  color: aqua;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+.contact-section h2 {
+  font-family: 'Georgia', serif; /* You can change this to any font you like */
+  font-size: 36px;
+  font-weight: bold;
+  color: #0d6efd; /* Bootstrap primary blue */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+
+.navbar {
+background: linear-gradient(to right, #000046, #1cb5e0); /* Dark blue to cyan gradient */
+
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+animation: slideDown 0.5s ease-in-out;
+transition: background 0.3s ease-in-out;
+z-index: 1000;
+}
+
+.navbar-brand {
+color: orangered !important;
+font-weight: bold;
+font-size: 1.6rem;
+transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.navbar-brand:hover {
+transform: scale(1.08);
+color: #ff6347 !important; /* Tomato */
+}
+
+.navbar-nav .nav-link {
+color: white !important;
+position: relative;
+font-weight: 500;
+margin: 0 0.5rem;
+transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+color: #0dcaf0 !important;
+}
+
+.navbar-nav .nav-link::after {
+content: '';
+position: absolute;
+width: 0%;
+height: 2px;
+bottom: 0;
+left: 0;
+background-color: #0dcaf0;
+transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+width: 100%;
+}
+
+.navbar-toggler {
+border: none;
+background: transparent;
+}
+
+@keyframes slideDown {
+from {
+transform: translateY(-100%);
+opacity: 0;
+}
+to {
+transform: translateY(0);
+opacity: 1;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer */
+footer.bg-dark {
+  background-color: #111 !important;
+  color: aqua;
+  padding: 3rem 0;
+}
+
+footer h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+footer p {
+  color: #ccc;
+}
+
+.copyright {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 2rem 0;
+    text-align: center;
+  }
+
+  .hero-section h1,
+  .hero-section h2 {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .row {
+    justify-content: center;
+  }
+}
+
+.bikes-title {
+  color: aqua; /* or any stylish color like #17d4d4, #00ffff, etc. */
+}
+
+
+
+
+/* Smooth card hover effect */
+.card:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Modern buttons */
+.btn-success, .btn-outline-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Section titles */
+h2.text-center.mb-4 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+  padding-bottom: 8px;
+  margin-bottom: 32px;
+}
+
+/* Footer Styling */
+footer.bg-dark {
+  background-color: #111 !important;
+}
+
+footer h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+
+/* VEHICLE CARD: Base Styling */
+.vehicle-card {
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border 0.4s ease;
+  border: 2px solid transparent;
+  color: #fff;
+}
+
+/* GRADIENT BACKGROUNDS */
+.vehicle-card.car {
+  background: linear-gradient(135deg, #667eea, #764ba2); /* Blue to Purple */
+}
+
+.vehicle-card.bike {
+  background: linear-gradient(135deg, #43e97b, #38f9d7); /* Green to Aqua */
+}
+
+.vehicle-card.lorry {
+  background: linear-gradient(135deg, #f857a6, #ff5858); /* Pink to Orange */
+}
+
+/* HOVER EFFECTS */
+.vehicle-card:hover {
+  transform: scale(1.05);
+  border: 2px solid #fff;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* IMAGE STYLING */
+.vehicle-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+  transition: transform 0.4s ease;
+}
+
+.vehicle-card:hover img {
+  transform: scale(1.1);
+}
+
+/* CARD BODY */
+.vehicle-card .card-body {
+  background: rgba(255, 255, 255, 0.9);
+  color: aqua;
+  padding: 15px;
+  border-top: none;
+  text-align: center;
+}
+
+/* TITLES */
+.vehicle-card .card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.vehicle-card .card-text {
+  font-size: 1rem;
+  color: aqua;
+  margin-bottom: 10px;
+}
+
+/* BUTTONS */
+.vehicle-card button {
+  margin: 0.3rem;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.vehicle-card .btn-success {
+  background-color: #28a745;
+  border: none;
+  color: white;
+}
+.vehicle-card .btn-success:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.vehicle-card .btn-outline-primary {
+  border: 2px solid #007bff;
+  background: transparent;
+  color: #007bff;
+}
+.vehicle-card .btn-outline-primary:hover {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .vehicle-card img {
+    height: 140px;
+  }
+
+  .vehicle-card .card-title {
+    font-size: 1rem;
+  }
+}
+
+
+
+
+/* Carousel Container */
+.carousel {
+  margin-top: 2rem;
+}
+
+/* Each Card Style */
+.carousel .card {
+  width: 30rem;
+  height: 25rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  background: linear-gradient(135deg, #ffffff, #f1f1f1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.carousel .card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Image */
+.carousel .card-img-top {
+  height: 70%;
+  object-fit: cover;
+  transition: transform 0.5s ease-in-out;
+  border-bottom: 4px solid #007bff;
+}
+
+.carousel .card:hover .card-img-top {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+/* Card Title */
+.carousel .card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #007bff;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: Text under category (if added) */
+.carousel .card-text {
+  color: #555;
+  font-size: 1rem;
+  padding-top: 0.5rem;
+}
+
+/* Smooth Carousel Slide Transition */
+.carousel-item {
+  transition: transform 1s ease-in-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel .card {
+    width: 90%;
+    height: auto;
+  }
+
+  .carousel .card-img-top {
+    height: 200px;
+  }
+}
+
+
+
+
+
+
+
+
